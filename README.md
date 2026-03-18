@@ -174,7 +174,7 @@ Un second appel API où le LLM analyse la cohérence des documents récupérés 
 ### Installation
 
 ```bash
-git clone https://github.com/julienmer/rag-poisoning-demo.git
+git clone https://github.com/julienmerconsulting/rag-poisoning-demo.git
 cd rag-poisoning-demo
 pip install -r requirements.txt
 ```
